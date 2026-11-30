@@ -38,9 +38,7 @@ export default function Contact() {
 
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
             {t.contact.title}{" "}
-            <span className="gradient-text">
-              {t.contact.titleHighlight}
-            </span>
+            <span className="gradient-text">{t.contact.titleHighlight}</span>
           </h2>
         </div>
 
@@ -57,10 +55,7 @@ export default function Contact() {
             <div className="flex flex-col justify-center">
               {/* Availability */}
               <div className="flex items-center gap-3">
-                <span
-                  aria-hidden="true"
-                  className="relative flex h-2.5 w-2.5"
-                >
+                <span aria-hidden="true" className="relative flex h-2.5 w-2.5">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan opacity-60" />
                   <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-cyan" />
                 </span>
@@ -97,7 +92,7 @@ export default function Contact() {
               <div className="mt-5 grid gap-3 sm:grid-cols-2">
                 {/* Email */}
                 <a
-                  href="mailto:syrine.elayeb.dev@gmail.com"
+                  href="mailto:syrine.elayeb21@gmail.com"
                   className="group rounded-xl border border-border bg-background p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-violet/30 hover:bg-gradient-to-r hover:from-violet/5 hover:to-cyan/5"
                 >
                   <div className="flex items-center justify-between">
@@ -114,7 +109,7 @@ export default function Contact() {
                   </div>
 
                   <p className="mt-2 truncate text-sm font-medium text-foreground">
-                    syrine.elayeb.dev@gmail.com
+                    syrine.elayeb21@gmail.com
                   </p>
                 </a>
 

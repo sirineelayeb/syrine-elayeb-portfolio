@@ -38,9 +38,7 @@ export default function Navbar() {
     setIsMenuOpen(false);
   };
 
-  const handleLanguageChange = (
-    lang: (typeof languages)[number],
-  ) => {
+  const handleLanguageChange = (lang: (typeof languages)[number]) => {
     setLanguage(lang);
   };
 
@@ -57,10 +55,7 @@ export default function Navbar() {
       document.documentElement.classList.remove("dark");
     }
 
-    localStorage.setItem(
-      "theme",
-      isDark ? "dark" : "light",
-    );
+    localStorage.setItem("theme", isDark ? "dark" : "light");
   }, [isDark]);
 
   /*
@@ -80,10 +75,7 @@ export default function Navbar() {
             onClick={closeMenu}
             className="justify-self-start text-lg font-semibold tracking-tight"
           >
-            Syrine{" "}
-            <span className="gradient-text font-bold">
-              Elayeb
-            </span>
+            Syrine <span className="gradient-text font-bold">Elayeb</span>
           </Link>
 
           {/* Desktop navigation */}
@@ -105,9 +97,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() =>
-                handleLanguageChange(
-                  language === "EN" ? "FR" : "EN",
-                )
+                handleLanguageChange(language === "EN" ? "FR" : "EN")
               }
               aria-label={`Switch to ${
                 language === "EN" ? "French" : "English"
@@ -122,9 +112,7 @@ export default function Navbar() {
               type="button"
               onClick={toggleTheme}
               aria-label={
-                isDark
-                  ? "Switch to light mode"
-                  : "Switch to dark mode"
+                isDark ? "Switch to light mode" : "Switch to dark mode"
               }
               className="group flex h-9 w-9 items-center justify-center rounded-full border border-border bg-surface text-muted transition-all duration-300 hover:border-violet/30 hover:bg-gradient-to-r hover:from-violet/5 hover:to-cyan/5 hover:text-violet"
             >
@@ -156,7 +144,7 @@ export default function Navbar() {
 
             {/* Download CV */}
             <a
-              href="/cv/Syrine_Elayeb__Resume.pdf"
+              href="/cv/Syrine_Elayeb_Resume.pdf"
               download
               aria-label={t.actions.downloadCV}
               className="group inline-flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-foreground transition-all duration-300 hover:border-violet/30 hover:bg-gradient-to-r hover:from-violet/5 hover:to-cyan/5 hover:text-violet"
@@ -190,13 +178,13 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {isMenuOpen && (
-      <MobileMenu
-        onClose={closeMenu}
-        language={language}
-        onLanguageChange={setLanguage}
-        isDark={isDark}
-        onToggleTheme={toggleTheme}
-      />
+        <MobileMenu
+          onClose={closeMenu}
+          language={language}
+          onLanguageChange={setLanguage}
+          isDark={isDark}
+          onToggleTheme={toggleTheme}
+        />
       )}
     </>
   );

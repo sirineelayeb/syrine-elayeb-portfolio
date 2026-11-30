@@ -16,8 +16,7 @@ export default function Hero() {
         <div className="max-w-5xl">
           {/* Name */}
           <h1 className="animate-fade-up text-6xl font-bold tracking-[-0.04em] sm:text-7xl lg:text-8xl">
-            Syrine{" "}
-            <span className="gradient-text">Elayeb</span>
+            Syrine <span className="gradient-text">Elayeb</span>
           </h1>
 
           {/* Professional roles */}
@@ -52,7 +51,7 @@ export default function Hero() {
             </Link>
 
             <a
-              href="/cv/Syrine_Elayeb__Resume.pdf"
+              href="/cv/Syrine_Elayeb_Resume.pdf"
               download
               className="inline-flex items-center justify-center rounded-full px-4 py-3 text-sm font-medium text-muted transition-colors hover:text-violet"
             >
