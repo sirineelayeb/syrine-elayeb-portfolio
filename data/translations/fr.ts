@@ -19,55 +19,44 @@ export const fr: Translation = {
   language: "Langue",
 
   hero: {
-
     label: "Développeuse Full-Stack",
 
-
-
     title:
-
       "Je crée des applications web modernes qui répondent à de vrais besoins.",
 
-
-
     description:
-
       "Je suis Syrine Elayeb, développeuse Full-Stack spécialisée dans la création d'applications évolutives avec React, Node.js, NestJS et des technologies backend modernes, avec un fort intérêt pour l'IA et l'IoT.",
 
-
-
     roles: [
-
       "Développeuse Full-Stack",
 
       "Ingénieure Full-Stack en IA",
 
       "Ingénieure Logiciel IoT",
-
     ],
   },
   about: {
-  label: "À propos de moi",
-  title: "Bonjour, je suis Syrine.",
+    label: "À propos de moi",
+    title: "Bonjour, je suis Syrine.",
 
-  paragraphs: [
-    "Je suis développeuse Full-Stack titulaire d'un Master en Internet des Objets, passionnée par la création de produits numériques pratiques et fiables.",
+    paragraphs: [
+      "Je suis développeuse Full-Stack titulaire d'un Master en Internet des Objets, passionnée par la création de produits numériques pratiques et fiables.",
 
-    "Je travaille aussi bien sur le frontend que sur le backend, avec une expérience en React, Next.js, Node.js, NestJS, Spring Boot et avec différentes bases de données modernes. J'aime transformer les idées en applications propres et maintenables.",
+      "Je travaille aussi bien sur le frontend que sur le backend, avec une expérience en React, Next.js, Node.js, NestJS, Spring Boot et avec différentes bases de données modernes. J'aime transformer les idées en applications propres et maintenables.",
 
-    "Je m'intéresse également à l'IA et à l'IoT, notamment lorsqu'ils peuvent être combinés avec le développement logiciel pour résoudre des problèmes concrets.",
-  ],
+      "Je m'intéresse également à l'IA et à l'IoT, notamment lorsqu'ils peuvent être combinés avec le développement logiciel pour résoudre des problèmes concrets.",
+    ],
 
-  facts: {
-    focus: "Domaine principal",
-    focusValue: "Développement Full-Stack",
+    facts: {
+      focus: "Domaine principal",
+      focusValue: "Développement Full-Stack",
 
-    interests: "Intérêts",
-    interestsValue: "IA · IoT · Backend",
+      interests: "Intérêts",
+      interestsValue: "IA · IoT · Backend",
 
-    basedIn: "Basée en",
-    basedInValue: "Tunisie",
-  },
+      basedIn: "Basée en",
+      basedInValue: "Tunisie",
+    },
   },
   skills: {
     label: "Compétences",
@@ -136,7 +125,6 @@ export const fr: Translation = {
           "Découvrez quelques-unes des interfaces et fonctionnalités clés du projet.",
       },
     },
-
 
     items: {
       nawat: {
@@ -403,13 +391,13 @@ export const fr: Translation = {
       },
 
       elearning: {
-        title: "Plateforme E-Learning",
+        title: "EduCare",
 
         shortDescription:
-          "Une plateforme d'apprentissage en ligne développée avec Angular et Spring Boot pour gérer les contenus pédagogiques et les utilisateurs.",
+          "Une plateforme d'apprentissage en ligne full-stack qui connecte étudiants et professeurs grâce aux cours, quiz, rendez-vous et suivi de progression, développée avec Angular et Spring Boot.",
 
         description:
-          "Ce projet est une plateforme E-Learning Full-Stack développée avec Angular pour le frontend et Spring Boot pour le backend. L'application fournit un environnement structuré permettant de gérer les utilisateurs, les contenus pédagogiques et les cours, tout en démontrant l'intégration d'un frontend moderne avec une API REST développée en Java.",
+          "EduCare est une plateforme d'apprentissage en ligne full-stack développée en équipe avec Angular pour le frontend et Spring Boot pour le backend. Elle réunit étudiants et professeurs dans un environnement sécurisé où les professeurs créent des cours et déposent des vidéos et des documents PDF, tandis que les étudiants s'inscrivent aux cours, passent des quiz interactifs, planifient des rendez-vous et suivent leur progression. La plateforme repose sur une authentification JWT avec contrôle d'accès basé sur les rôles, une base de données MySQL et des notifications par e-mail pour les inscriptions et les mises à jour des cours.",
 
         category: "Full-Stack",
 
@@ -417,51 +405,75 @@ export const fr: Translation = {
           {
             title: "Gestion des cours",
             description:
-              "Créer et gérer les cours et organiser les contenus pédagogiques au sein de la plateforme.",
+              "Les professeurs créent et gèrent leurs cours, organisent les contenus et déposent des vidéos et des documents PDF pour leurs étudiants.",
           },
           {
-            title: "Gestion des utilisateurs",
+            title: "Inscription aux cours",
             description:
-              "Gérer les utilisateurs de la plateforme et leurs accès à l'environnement d'apprentissage.",
+              "Les étudiants parcourent le catalogue, s'inscrivent aux cours et accèdent aux vidéos et aux supports pédagogiques téléchargeables.",
           },
           {
-            title: "Contenus pédagogiques",
+            title: "Quiz interactifs",
             description:
-              "Fournir un environnement structuré pour organiser et consulter les ressources pédagogiques.",
+              "Les professeurs créent des quiz pour leurs cours, et les étudiants les passent et consultent leurs résultats.",
           },
           {
-            title: "Frontend Angular",
+            title: "Suivi de la progression",
             description:
-              "Développer une application frontend responsive avec Angular et TypeScript.",
+              "Les étudiants suivent leur progression, tandis que les professeurs surveillent l'avancement des étudiants inscrits.",
           },
           {
-            title: "API REST",
+            title: "Planification de rendez-vous",
             description:
-              "Exposer les fonctionnalités backend via une API REST Spring Boot connectée à la base de données de l'application.",
+              "Les étudiants et les professeurs peuvent planifier des rendez-vous pour compléter l'apprentissage au-delà du contenu des cours.",
+          },
+          {
+            title: "Discussions et notifications",
+            description:
+              "Les forums de discussion favorisent la collaboration, et les notifications par e-mail tiennent les utilisateurs informés des inscriptions et des mises à jour des cours.",
+          },
+          {
+            title: "Authentification sécurisée",
+            description:
+              "L'authentification JWT et le contrôle d'accès basé sur les rôles protègent les endpoints de l'API et séparent les permissions des étudiants et des professeurs.",
           },
         ],
 
         challenges: [
           {
+            title: "Sécurité basée sur les rôles",
+            problem:
+              "Les étudiants et les professeurs ont des permissions différentes, et chaque endpoint de l'API devait être protégé contre les accès non autorisés.",
+            solution:
+              "Nous avons mis en place une authentification JWT avec Spring Security et un contrôle d'accès basé sur les rôles, de sorte que chaque endpoint n'accepte que les rôles autorisés.",
+          },
+          {
             title: "Intégration frontend-backend",
             problem:
-              "Le frontend Angular doit communiquer de manière fiable avec le backend Spring Boot tout en gérant les données et les interactions utilisateur.",
+              "Le frontend Angular doit communiquer de manière fiable avec le backend Spring Boot tout en gérant l'authentification, les données de l'application et les interactions utilisateur.",
             solution:
-              "J'ai mis en place une communication basée sur une API REST entre Angular et Spring Boot afin de séparer clairement les responsabilités du frontend et du backend.",
+              "Nous avons mis en place une communication basée sur une API REST entre Angular et Spring Boot, avec le JWT envoyé à chaque requête, afin de séparer clairement les responsabilités du frontend et du backend.",
           },
           {
             title: "Gestion des données pédagogiques",
             problem:
-              "Les cours, les utilisateurs et les contenus pédagogiques créent plusieurs relations qui doivent être stockées et récupérées de manière cohérente.",
+              "Les cours, les utilisateurs, les inscriptions, les quiz, les rendez-vous et les progressions sont étroitement liés et doivent être stockés et récupérés de manière cohérente.",
             solution:
-              "J'ai utilisé MySQL avec le backend Spring Boot afin de structurer et gérer les données pédagogiques de l'application.",
+              "Nous avons conçu un schéma relationnel MySQL géré par le backend Spring Boot afin de structurer les données pédagogiques de la plateforme.",
+          },
+          {
+            title: "Gestion des fichiers de cours",
+            problem:
+              "Les professeurs déposent des vidéos et des documents PDF, et les étudiants doivent pouvoir y accéder de manière fiable depuis leurs cours.",
+            solution:
+              "Nous avons développé un module de gestion de fichiers dans le backend pour gérer les téléversements et fournir les supports pédagogiques aux étudiants inscrits.",
           },
           {
             title: "Création d'un frontend maintenable",
             problem:
               "Lorsque le nombre d'écrans et de fonctionnalités augmente, le code frontend peut devenir difficile à maintenir.",
             solution:
-              "J'ai structuré l'application Angular avec des composants réutilisables et organisé le frontend autour de responsabilités fonctionnelles clairement définies.",
+              "Nous avons structuré l'application Angular avec des composants réutilisables, organisés autour de responsabilités fonctionnelles clairement définies.",
           },
         ],
 
@@ -470,78 +482,77 @@ export const fr: Translation = {
     },
   },
   experience: {
-  label: "Expérience",
+    label: "Expérience",
 
-  title: "Là où j'ai",
-  titleHighlight: "construit et appris.",
-
-  description:
-    "Mon expérience professionnelle m'a permis de travailler sur le frontend, le backend, les bases de données, les systèmes temps réel, l'IA et l'IoT.",
-
-  items: [
-    {
-      key: "quetraTechHaulTrack",
-      description:
-        "J'ai travaillé sur HaulTrack, une plateforme intelligente de gestion de flotte permettant le suivi des véhicules en temps réel, le traitement de la télémétrie et l'analyse de données basée sur l'IA.",
-    },
-    {
-      key: "quetraTechRoboHealth",
-      description:
-        "J'ai développé RoboHealth, une plateforme de surveillance de la santé des robots basée sur l'IA pour la maintenance prédictive. J'ai construit et évalué un modèle de détection d'anomalies basé sur XGBoost à partir de données de télémétrie de robots industriels.",
-    },
-    {
-      key: "leaderPos",
-      description:
-        "J'ai développé une plateforme E-Learning avec un frontend Angular moderne et un backend Spring Boot pour la gestion des contenus pédagogiques et des utilisateurs.",
-    },
-  ],
-
-  highlight: {
-    label: "Évoluer grâce à l'expérience",
+    title: "Là où j'ai",
+    titleHighlight: "construit et appris.",
 
     description:
-      "De la création de plateformes web au travail avec des systèmes temps réel, l'IA et l'IoT, chaque expérience a enrichi ma manière d'aborder le développement logiciel.",
+      "Mon expérience professionnelle m'a permis de travailler sur le frontend, le backend, les bases de données, les systèmes temps réel, l'IA et l'IoT.",
 
-    fullStack: "Full-Stack",
-    aiIot: "IA & IoT",
+    items: [
+      {
+        key: "quetraTechHaulTrack",
+        description:
+          "J'ai travaillé sur HaulTrack, une plateforme intelligente de gestion de flotte permettant le suivi des véhicules en temps réel, le traitement de la télémétrie et l'analyse de données basée sur l'IA.",
+      },
+      {
+        key: "quetraTechRoboHealth",
+        description:
+          "J'ai développé RoboHealth, une plateforme de surveillance de la santé des robots basée sur l'IA pour la maintenance prédictive. J'ai construit et évalué un modèle de détection d'anomalies basé sur XGBoost à partir de données de télémétrie de robots industriels.",
+      },
+      {
+        key: "leaderPos",
+        description:
+          "J'ai développé une plateforme E-Learning avec un frontend Angular moderne et un backend Spring Boot pour la gestion des contenus pédagogiques et des utilisateurs.",
+      },
+    ],
+
+    highlight: {
+      label: "Évoluer grâce à l'expérience",
+
+      description:
+        "De la création de plateformes web au travail avec des systèmes temps réel, l'IA et l'IoT, chaque expérience a enrichi ma manière d'aborder le développement logiciel.",
+
+      fullStack: "Full-Stack",
+      aiIot: "IA & IoT",
+    },
   },
-},
-contact: {
-  label: "Contact",
+  contact: {
+    label: "Contact",
 
-  title: "Construisons quelque chose",
-  titleHighlight: "d'utile.",
+    title: "Construisons quelque chose",
+    titleHighlight: "d'utile.",
 
-  availability: "Ouverte aux nouvelles opportunités",
+    availability: "Ouverte aux nouvelles opportunités",
 
-  getInTouch: "Me contacter",
+    getInTouch: "Me contacter",
 
-  opportunityTitle: "Vous avez une idée ou une opportunité ?",
+    opportunityTitle: "Vous avez une idée ou une opportunité ?",
 
-  opportunityDescription:
-    "Que vous recherchiez une développeuse Full-Stack, que vous construisiez une application web ou que vous exploriez un projet axé sur l'IA, n'hésitez pas à me contacter.",
+    opportunityDescription:
+      "Que vous recherchiez une développeuse Full-Stack, que vous construisiez une application web ou que vous exploriez un projet axé sur l'IA, n'hésitez pas à me contacter.",
 
-  opportunityDescriptionSecond:
-    "Je suis toujours intéressée par les nouveaux projets, les collaborations et les défis techniques stimulants.",
+    opportunityDescriptionSecond:
+      "Je suis toujours intéressée par les nouveaux projets, les collaborations et les défis techniques stimulants.",
 
-  contactMe: "Mes coordonnées",
+    contactMe: "Mes coordonnées",
 
-  email: "Email",
-  whatsapp: "WhatsApp",
-  github: "GitHub",
-  linkedin: "LinkedIn",
+    email: "Email",
+    whatsapp: "WhatsApp",
+    github: "GitHub",
+    linkedin: "LinkedIn",
 
-  messageMe: "M'envoyer un message",
+    messageMe: "M'envoyer un message",
 
-  bottomStatement: "Créer des produits, résoudre des problèmes et toujours",
+    bottomStatement: "Créer des produits, résoudre des problèmes et toujours",
 
-  bottomHighlight: "apprendre quelque chose de nouveau.",
-},
-footer: {
-  rights: "Tous droits réservés.",
-  github: "Profil GitHub",
-  linkedin: "Profil LinkedIn",
-  email: "Envoyer un email à Syrine Elayeb",
-},
+    bottomHighlight: "apprendre quelque chose de nouveau.",
+  },
+  footer: {
+    rights: "Tous droits réservés.",
+    github: "Profil GitHub",
+    linkedin: "Profil LinkedIn",
+    email: "Envoyer un email à Syrine Elayeb",
+  },
 };
-

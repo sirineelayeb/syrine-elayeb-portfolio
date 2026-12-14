@@ -1,32 +1,15 @@
-export type ProjectKey =
-
-  | "nawat"
-
-  | "haultrack"
-
-  | "aiRobotHealth"
-
-  | "elearning";
-
-
+export type ProjectKey = "nawat" | "haultrack" | "aiRobotHealth" | "elearning";
 
 export interface Project {
-
   slug: string;
 
   key: ProjectKey;
-
-
 
   category: string;
 
   technologies: string[];
 
-
-
   featured: boolean;
-
-
 
   github?: string;
 
@@ -38,14 +21,9 @@ export interface Project {
 
   video?: string;
 
-
-
   screenshots?: {
-
     src: string;
-
   }[];
-
 }
 export const projects: Project[] = [
   {
@@ -122,9 +100,23 @@ export const projects: Project[] = [
     slug: "elearning-platform",
     key: "elearning",
     category: "Full-Stack",
-    technologies: ["Angular", "Spring Boot", "MySQL", "Java"],
-    github:
-      "https://github.com/sirineelayeb/E-Learning-Platform-Project",
+    technologies: [
+      "Angular",
+      "TypeScript",
+      "Spring Boot",
+      "Java",
+      "MySQL",
+      "REST API",
+      "JWT",
+      "Maven",
+    ],
+    image: "/images/projects/elearning-platform/1.png",
+    screenshots: [
+      { src: "/images/projects/elearning-platform/2.png" },
+      { src: "/images/projects/elearning-platform/4.png" },
+      { src: "/images/projects/elearning-platform/3.png" },
+    ],
+    github: "https://github.com/sirineelayeb/E-Learning-Platform-Project",
     featured: true,
   },
 ];

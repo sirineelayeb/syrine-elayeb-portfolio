@@ -19,53 +19,43 @@ export const en: Translation = {
   language: "Language",
 
   hero: {
-
     label: "Full-Stack Developer",
-
-
 
     title: "I build modern web applications that solve real problems.",
 
-
-
     description:
-
       "I'm Syrine Elayeb, a Full-Stack Developer focused on building scalable applications with React, Node.js, NestJS, and modern backend technologies, with a strong interest in AI and IoT.",
 
-
-
     roles: [
-
       "Full-Stack Developer",
 
       "Full-Stack AI Engineer",
 
       "IoT Software Engineer",
-
     ],
   },
   about: {
-  label: "About me",
-  title: "Hi, I'm Syrine.",
+    label: "About me",
+    title: "Hi, I'm Syrine.",
 
-  paragraphs: [
-    "I'm a Full-Stack Developer with a Master's degree in Internet of Things, passionate about building practical and reliable digital products.",
+    paragraphs: [
+      "I'm a Full-Stack Developer with a Master's degree in Internet of Things, passionate about building practical and reliable digital products.",
 
-    "I work across the frontend and backend, with experience in React, Next.js, Node.js, NestJS, Spring Boot, and modern databases. I enjoy turning ideas into clean, maintainable applications.",
+      "I work across the frontend and backend, with experience in React, Next.js, Node.js, NestJS, Spring Boot, and modern databases. I enjoy turning ideas into clean, maintainable applications.",
 
-    "I'm also interested in AI and IoT, especially where they can be combined with software engineering to solve real-world problems.",
-  ],
+      "I'm also interested in AI and IoT, especially where they can be combined with software engineering to solve real-world problems.",
+    ],
 
-  facts: {
-    focus: "Focus",
-    focusValue: "Full-Stack Development",
+    facts: {
+      focus: "Focus",
+      focusValue: "Full-Stack Development",
 
-    interests: "Interests",
-    interestsValue: "AI · IoT · Backend",
+      interests: "Interests",
+      interestsValue: "AI · IoT · Backend",
 
-    basedIn: "Based in",
-    basedInValue: "Tunisia",
-  },
+      basedIn: "Based in",
+      basedInValue: "Tunisia",
+    },
   },
   skills: {
     label: "Skills",
@@ -400,13 +390,13 @@ export const en: Translation = {
       },
 
       elearning: {
-        title: "E-Learning Platform",
+        title: "EduCare",
 
         shortDescription:
-          "A web-based learning platform built with Angular and Spring Boot for managing educational content and users.",
+          "A full-stack e-learning platform connecting students and professors through courses, quizzes, meetings and progress tracking, built with Angular and Spring Boot.",
 
         description:
-          "This project is a full-stack e-learning platform developed with Angular on the frontend and Spring Boot on the backend. The application provides a structured environment for managing users, educational content, and courses while demonstrating the integration of a modern frontend with a Java-based REST API.",
+          "EduCare is a full-stack e-learning platform developed as a team project with Angular on the frontend and Spring Boot on the backend. It connects students and professors in one secure environment where professors create courses and upload videos and PDFs, and students enroll, take interactive quizzes, schedule meetings and track their learning progress. The platform uses JWT authentication with role-based access control, a MySQL database, and email notifications for course subscriptions and updates.",
 
         category: "Full-Stack",
 
@@ -414,51 +404,75 @@ export const en: Translation = {
           {
             title: "Course Management",
             description:
-              "Create and manage courses and organize educational content within the platform.",
+              "Professors create and manage courses, organize content, and upload videos and PDF documents for their students.",
           },
           {
-            title: "User Management",
+            title: "Course Enrollment",
             description:
-              "Manage platform users and their access to the learning environment.",
+              "Students browse the course catalog, subscribe to courses, and access videos and downloadable learning materials.",
           },
           {
-            title: "Learning Content",
+            title: "Interactive Quizzes",
             description:
-              "Provide a structured environment for organizing and accessing educational resources.",
+              "Professors build quizzes for their courses, and students take them and review their results.",
           },
           {
-            title: "Angular Frontend",
+            title: "Progress Tracking",
             description:
-              "Build a responsive frontend application using Angular and TypeScript.",
+              "Students follow their learning progress, while professors monitor how enrolled students are advancing.",
           },
           {
-            title: "REST API",
+            title: "Meeting Scheduling",
             description:
-              "Expose backend functionality through a Spring Boot REST API connected to the application database.",
+              "Students and professors can schedule meetings to support learning beyond the course content.",
+          },
+          {
+            title: "Discussions & Notifications",
+            description:
+              "Course discussion forums encourage collaboration, and email notifications keep users informed about subscriptions and course updates.",
+          },
+          {
+            title: "Secure Authentication",
+            description:
+              "JWT-based authentication and role-based access control protect API endpoints and separate student and professor permissions.",
           },
         ],
 
         challenges: [
           {
+            title: "Role-Based Security",
+            problem:
+              "Students and professors need different permissions, and every API endpoint had to be protected from unauthorized access.",
+            solution:
+              "We implemented JWT authentication with Spring Security and role-based access control, so each endpoint only accepts the roles allowed to use it.",
+          },
+          {
             title: "Frontend-Backend Integration",
             problem:
-              "The Angular frontend needs to communicate reliably with the Spring Boot backend while handling application data and user interactions.",
+              "The Angular frontend needs to communicate reliably with the Spring Boot backend while handling authentication, application data and user interactions.",
             solution:
-              "I implemented a REST-based communication layer between Angular and Spring Boot to keep the frontend and backend responsibilities clearly separated.",
+              "We built a REST-based communication layer between Angular and Spring Boot, with the JWT sent on each request, keeping frontend and backend responsibilities clearly separated.",
           },
           {
             title: "Managing Educational Data",
             problem:
-              "Courses, users, and learning content create relationships that need to be stored and retrieved consistently.",
+              "Courses, users, enrollments, quizzes, meetings and progress records are closely related and must be stored and retrieved consistently.",
             solution:
-              "I used MySQL with the Spring Boot backend to structure and manage the application's educational data.",
+              "We designed a relational MySQL schema managed by the Spring Boot backend to structure the platform's educational data.",
+          },
+          {
+            title: "Handling Course Files",
+            problem:
+              "Professors upload videos and PDF documents, and students need to access them reliably from their courses.",
+            solution:
+              "We built a dedicated file management module in the backend to handle uploads and serve learning materials to enrolled students.",
           },
           {
             title: "Building a Maintainable Frontend",
             problem:
-              "As the number of screens and features grows, frontend code can become difficult to maintain.",
+              "As the number of screens and features grew, the frontend code could become difficult to maintain.",
             solution:
-              "I structured the Angular application into reusable components and organized the frontend around clear feature responsibilities.",
+              "We structured the Angular application into reusable components organized around clear feature responsibilities.",
           },
         ],
 
@@ -467,40 +481,25 @@ export const en: Translation = {
     },
   },
   contact: {
-
     label: "Contact",
 
     title: "Let's build something",
 
     titleHighlight: "useful.",
 
-
-
     availability: "Open to new opportunities",
-
-
 
     getInTouch: "Get in touch",
 
     opportunityTitle: "Have an idea or opportunity?",
 
-
-
     opportunityDescription:
-
       "Whether you're looking for a Full-Stack Developer, building a web application, or exploring an AI-focused project, feel free to reach out.",
 
-
-
     opportunityDescriptionSecond:
-
       "I'm always interested in discussing new projects, collaborations, and interesting technical challenges.",
 
-
-
     contactMe: "Contact me",
-
-
 
     email: "Email",
 
@@ -510,90 +509,60 @@ export const en: Translation = {
 
     linkedin: "LinkedIn",
 
-
-
     messageMe: "Message me",
-
-
 
     bottomStatement: "Building products, solving problems, and always",
 
     bottomHighlight: "learning something new.",
-
   },
   footer: {
-  rights: "All rights reserved.",
-  github: "GitHub profile",
-  linkedin: "LinkedIn profile",
-  email: "Email Syrine Elayeb",
-},
-experience: {
+    rights: "All rights reserved.",
+    github: "GitHub profile",
+    linkedin: "LinkedIn profile",
+    email: "Email Syrine Elayeb",
+  },
+  experience: {
+    label: "Experience",
 
-  label: "Experience",
+    title: "Where I've",
 
-
-
-  title: "Where I've",
-
-  titleHighlight: "built and learned.",
-
-
-
-  description:
-
-    "My professional experience has given me the opportunity to work across frontend, backend, databases, real-time systems, AI, and IoT.",
-
-
-
-  items: [
-
-    {
-
-      key: "quetraTechHaulTrack",
-
-      description:
-
-        "Worked on HaulTrack, an intelligent fleet management platform for real-time vehicle tracking, telemetry processing, and AI-powered data analysis.",
-
-    },
-
-    {
-
-      key: "quetraTechRoboHealth",
-
-      description:
-
-        "Developed RoboHealth, an AI-based robot health monitoring platform for predictive maintenance. Built and evaluated an XGBoost anomaly detection model using industrial robot telemetry.",
-
-    },
-
-    {
-
-      key: "leaderPos",
-
-      description:
-
-        "Developed an e-learning platform with a modern Angular frontend and Spring Boot backend for managing educational content and users.",
-
-    },
-
-  ],
-
-
-
-  highlight: {
-
-    label: "Growing through experience",
+    titleHighlight: "built and learned.",
 
     description:
+      "My professional experience has given me the opportunity to work across frontend, backend, databases, real-time systems, AI, and IoT.",
 
-      "From building web platforms to working with real-time systems, AI, and IoT, each experience has expanded the way I approach software engineering.",
+    items: [
+      {
+        key: "quetraTechHaulTrack",
 
-    fullStack: "Full-Stack",
+        description:
+          "Worked on HaulTrack, an intelligent fleet management platform for real-time vehicle tracking, telemetry processing, and AI-powered data analysis.",
+      },
 
-    aiIot: "AI & IoT",
+      {
+        key: "quetraTechRoboHealth",
 
+        description:
+          "Developed RoboHealth, an AI-based robot health monitoring platform for predictive maintenance. Built and evaluated an XGBoost anomaly detection model using industrial robot telemetry.",
+      },
+
+      {
+        key: "leaderPos",
+
+        description:
+          "Developed an e-learning platform with a modern Angular frontend and Spring Boot backend for managing educational content and users.",
+      },
+    ],
+
+    highlight: {
+      label: "Growing through experience",
+
+      description:
+        "From building web platforms to working with real-time systems, AI, and IoT, each experience has expanded the way I approach software engineering.",
+
+      fullStack: "Full-Stack",
+
+      aiIot: "AI & IoT",
+    },
   },
-
-},
 };
