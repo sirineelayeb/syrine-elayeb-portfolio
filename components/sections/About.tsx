@@ -8,10 +8,12 @@ import { getTranslations } from "@/lib/translations";
 
 const socialLinks = [
   {
+    name: "GitHub",
     href: "https://github.com/sirineelayeb",
     icon: FaGithub,
   },
   {
+    name: "LinkedIn",
     href: "https://www.linkedin.com/in/syrine-elayeb-455235243/",
     icon: FaLinkedinIn,
   },

@@ -31,7 +31,7 @@ export default function Hero() {
           <div className="grid items-center gap-14 lg:grid-cols-[1fr_1.4fr_1fr] lg:gap-10">
             <div className="order-2 animate-fade-up lg:order-1">
               <p className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-muted">
-                {t.hero.greeting}
+                {t.hero.label}
               </p>
 
               <div className="min-h-16 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">

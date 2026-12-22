@@ -38,7 +38,7 @@ const inputClass =
 export default function Contact() {
   const { language } = useLanguage();
   const t = getTranslations(language);
-  const f = formCopy[language === "fr" ? "fr" : "en"];
+  const f = formCopy[language === "FR" ? "fr" : "en"];
 
   const [status, setStatus] = useState("");
 
@@ -61,11 +61,15 @@ export default function Contact() {
     },
   ];
 
-  async function handleSubmit(e) {
+  const handleSubmit = async (e: {
+    preventDefault: () => void;
+    currentTarget: HTMLFormElement;
+  }) => {
     e.preventDefault();
     setStatus("sending");
 
-    const data = new FormData(e.currentTarget);
+    const form = e.currentTarget;
+    const data = new FormData(form);
     data.append("access_key", process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "");
 
     try {
@@ -83,7 +87,7 @@ export default function Contact() {
     } catch {
       setStatus("error");
     }
-  }
+  };
 
   return (
     <section
@@ -157,7 +161,7 @@ export default function Contact() {
                 <input
                   name="name"
                   type="text"
-                  placeholder={language === "fr" ? "Votre nom" : "Your name"}
+                  placeholder={language === "FR" ? "Votre nom" : "Your name"}
                   required
                   className={inputClass}
                 />
@@ -180,7 +184,7 @@ export default function Contact() {
                   name="subject"
                   type="text"
                   placeholder={
-                    language === "fr" ? "Offre d'emploi" : "Job opportunity"
+                    language === "FR" ? "Offre d'emploi" : "Job opportunity"
                   }
                   required
                   className={inputClass}
@@ -193,7 +197,7 @@ export default function Contact() {
                   name="message"
                   rows={5}
                   placeholder={
-                    language === "fr"
+                    language === "FR"
                       ? "Parlez-moi de votre projet ou du poste..."
                       : "Tell me about your project or role..."
                   }
