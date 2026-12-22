@@ -28,11 +28,12 @@ export const en: Translation = {
 
     roles: [
       "Full-Stack Developer",
-
       "Full-Stack AI Engineer",
-
       "IoT Software Engineer",
     ],
+
+    learning:
+      "Always learning, exploring new technologies, and turning ideas into useful solutions.",
   },
   about: {
     label: "About me",
@@ -473,6 +474,74 @@ export const en: Translation = {
               "As the number of screens and features grew, the frontend code could become difficult to maintain.",
             solution:
               "We structured the Angular application into reusable components organized around clear feature responsibilities.",
+          },
+        ],
+
+        screenshots: [],
+      },
+      miniAI: {
+        title: "MiniAI – AI-Powered Chatbot",
+
+        shortDescription:
+          "An AI-powered chatbot built with React and NestJS, integrating Google's Gemini API to provide intelligent conversational experiences.",
+
+        description:
+          "MiniAI is a full-stack AI chatbot application designed to provide an interactive conversational experience. It combines a React frontend with a NestJS backend and integrates Google's Gemini API to generate AI-powered responses. The application features a responsive chat interface, message management, and formatted AI responses.",
+
+        category: "Full-Stack · Generative AI",
+
+        features: [
+          {
+            title: "AI-Powered Conversations",
+            description:
+              "Integrate Google's Gemini API to generate intelligent and contextual responses to user messages.",
+          },
+          {
+            title: "Interactive Chat Interface",
+            description:
+              "Provide a responsive conversational interface with a clean design and real-time message display.",
+          },
+          {
+            title: "Markdown Rendering",
+            description:
+              "Display AI responses with formatted text, code blocks, lists, and structured content.",
+          },
+          {
+            title: "Backend API Integration",
+            description:
+              "Use NestJS to handle communication between the frontend and Google's Gemini API.",
+          },
+          {
+            title: "Modular Architecture",
+            description:
+              "Separate frontend and backend responsibilities for better maintainability and scalability.",
+          },
+        ],
+
+        challenges: [
+          {
+            title: "Integrating an LLM API",
+            problem:
+              "Connecting an external large language model API while maintaining a clean application architecture.",
+
+            solution:
+              "Integrated Google's Gemini API through the NestJS backend, keeping API communication separate from the frontend.",
+          },
+          {
+            title: "Displaying AI Responses",
+            problem:
+              "AI-generated responses can contain structured content, code snippets, and Markdown formatting.",
+
+            solution:
+              "Implemented Markdown rendering to make generated responses easier to read and understand.",
+          },
+          {
+            title: "Building an Interactive Chat Experience",
+            problem:
+              "Creating a smooth conversational experience requires clear message organization and responsive interface updates.",
+
+            solution:
+              "Developed a reusable React chat interface to display user messages and AI responses in a structured conversation.",
           },
         ],
 

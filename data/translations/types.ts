@@ -1,11 +1,9 @@
 import type { ProjectKey } from "@/data/projects";
+
 export interface ProjectTranslation {
   title: string;
-
   shortDescription: string;
-
   description: string;
-
   category: string;
 
   features: {
@@ -48,24 +46,23 @@ export interface Translation {
     title: string;
     description: string;
     roles: string[];
+    learning: string;
   };
+
   about: {
-  label: string;
-  title: string;
+    label: string;
+    title: string;
+    paragraphs: string[];
 
-  paragraphs: string[];
-
-  facts: {
-    focus: string;
-    focusValue: string;
-
-    interests: string;
-    interestsValue: string;
-
-    basedIn: string;
-    basedInValue: string;
+    facts: {
+      focus: string;
+      focusValue: string;
+      interests: string;
+      interestsValue: string;
+      basedIn: string;
+      basedInValue: string;
+    };
   };
-};
 
   skills: {
     label: string;
@@ -93,128 +90,82 @@ export interface Translation {
   };
 
   projects: {
-
     label: string;
-
     title: string;
-
     titleHighlight: string;
-
-
-
     description: string;
-
     closingDescription: string;
-
     backToProjects: string;
 
-
-
     actions: {
-
       viewProject: string;
-
       watchDemo: string;
-
       viewApp: string;
-
     };
 
+    sections: {
+      overview: string;
+      about: string;
+      features: string;
+      featuresTitle: string;
+      challenges: string;
+      challengesTitle: string;
+      challengesDescription: string;
+      problem: string;
+      approach: string;
 
-  sections: {
-    overview: string;
-    about: string;
-
-    features: string;
-    featuresTitle: string;
-
-    challenges: string;
-    challengesTitle: string;
-    challengesDescription: string;
-
-    problem: string;
-    approach: string;
-
-    screenshots: {
-      label: string;
-      title: string;
-      description: string;
+      screenshots: {
+        label: string;
+        title: string;
+        description: string;
+      };
     };
-  };
-
-
-
 
     items: Record<ProjectKey, ProjectTranslation>;
-
   };
+
   experience: {
-  label: string;
-  title: string;
-  titleHighlight: string;
-  description: string;
-
-  items: {
-    key: string;
-    description: string;
-  }[];
-
-  highlight: {
     label: string;
+    title: string;
+    titleHighlight: string;
     description: string;
-    fullStack: string;
-    aiIot: string;
+
+    items: {
+      key: string;
+      description: string;
+    }[];
+
+    highlight: {
+      label: string;
+      description: string;
+      fullStack: string;
+      aiIot: string;
+    };
   };
-};
-contact: {
 
-  label: string;
+  contact: {
+    label: string;
+    title: string;
+    titleHighlight: string;
+    availability: string;
+    getInTouch: string;
+    opportunityTitle: string;
+    opportunityDescription: string;
+    opportunityDescriptionSecond: string;
+    contactMe: string;
+    email: string;
+    whatsapp: string;
+    github: string;
+    linkedin: string;
+    messageMe: string;
+    bottomStatement: string;
+    bottomHighlight: string;
+  };
 
-  title: string;
-
-  titleHighlight: string;
-
-
-
-  availability: string;
-
-  getInTouch: string;
-
-  opportunityTitle: string;
-
-  opportunityDescription: string;
-
-  opportunityDescriptionSecond: string;
-
-
-
-  contactMe: string;
-
-
-
-  email: string;
-
-  whatsapp: string;
-
-  github: string;
-
-  linkedin: string;
-
-
-
-  messageMe: string;
-
-
-
-  bottomStatement: string;
-
-  bottomHighlight: string;
-
-};
-footer: {
-  rights: string;
-  github: string;
-  linkedin: string;
-  email: string;
-};
+  footer: {
+    rights: string;
+    github: string;
+    linkedin: string;
+    email: string;
+  };
 }

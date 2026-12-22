@@ -15,9 +15,10 @@ export const skillGroups: SkillGroup[] = [
       "TypeScript",
       "JavaScript",
       "Tailwind CSS",
+      "HTML5",
+      "CSS3",
     ],
   },
-
   {
     number: "02",
     key: "backend",
@@ -27,39 +28,26 @@ export const skillGroups: SkillGroup[] = [
       "Express.js",
       "Spring Boot",
       "FastAPI",
+      "REST APIs",
+      "Socket.IO",
     ],
   },
-
   {
     number: "03",
     key: "databases",
-    skills: [
-      "PostgreSQL",
-      "MongoDB",
-      "MySQL",
-      "Redis",
-      "Prisma",
-    ],
+    skills: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "Prisma"],
   },
-
   {
     number: "04",
     key: "aiIot",
-    skills: [
-      "Python",
-      "Scikit-learn",
-      "XGBoost",
-      "YOLOv8",
-      "MQTT",
-      "EasyOCR",
-    ],
+    skills: ["Python", "Scikit-learn", "XGBoost", "YOLOv8", "EasyOCR", "MQTT"],
   },
-
   {
     number: "05",
     key: "toolsDevops",
     skills: [
       "Git",
+      "GitHub",
       "GitHub Actions",
       "Docker",
       "Postman",

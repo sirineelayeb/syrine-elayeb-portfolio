@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { getTranslations } from "@/lib/translations";
-
+import Logo from "./Logo";
 import MobileMenu from "./MobileMenu";
 
 const navigation = [
@@ -70,14 +70,7 @@ export default function Navbar() {
       <header className="fixed top-0 z-50 w-full border-b border-border/60 bg-background/80 backdrop-blur-md">
         <nav className="mx-auto grid h-16 max-w-7xl grid-cols-[1fr_auto] items-center px-6 md:grid-cols-[minmax(180px,1fr)_auto_minmax(320px,1fr)]">
           {/* Logo */}
-          <Link
-            href="/"
-            onClick={closeMenu}
-            className="justify-self-start text-lg font-semibold tracking-tight"
-          >
-            Syrine <span className="gradient-text font-bold">Elayeb</span>
-          </Link>
-
+          <Logo onClick={closeMenu} />
           {/* Desktop navigation */}
           <div className="hidden items-center justify-center gap-8 md:flex">
             {navigation.map((item) => (

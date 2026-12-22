@@ -8,16 +8,6 @@ export const fr: Translation = {
     experience: "Expérience",
     contact: "Contact",
   },
-
-  actions: {
-    linkedin: "LinkedIn",
-    downloadCV: "CV",
-    letsTalk: "Discutons",
-    viewWork: "Voir mes projets",
-  },
-
-  language: "Langue",
-
   hero: {
     label: "Développeuse Full-Stack",
 
@@ -29,12 +19,22 @@ export const fr: Translation = {
 
     roles: [
       "Développeuse Full-Stack",
-
       "Ingénieure Full-Stack en IA",
-
       "Ingénieure Logiciel IoT",
     ],
+
+    learning:
+      "Toujours apprendre, explorer de nouvelles technologies et transformer les idées en solutions utiles.",
   },
+  actions: {
+    linkedin: "LinkedIn",
+    downloadCV: "CV",
+    letsTalk: "Discutons",
+    viewWork: "Voir mes projets",
+  },
+
+  language: "Langue",
+
   about: {
     label: "À propos de moi",
     title: "Bonjour, je suis Syrine.",
@@ -474,6 +474,70 @@ export const fr: Translation = {
               "Lorsque le nombre d'écrans et de fonctionnalités augmente, le code frontend peut devenir difficile à maintenir.",
             solution:
               "Nous avons structuré l'application Angular avec des composants réutilisables, organisés autour de responsabilités fonctionnelles clairement définies.",
+          },
+        ],
+
+        screenshots: [],
+      },
+      miniAI: {
+        title: "MiniAI – Chatbot intelligent",
+        shortDescription:
+          "Un chatbot basé sur l'intelligence artificielle, développé avec React et NestJS et intégrant l'API Gemini de Google.",
+
+        description:
+          "MiniAI est une application full-stack de chatbot conçue pour offrir une expérience conversationnelle interactive. Elle combine une interface React avec un backend NestJS et intègre l'API Gemini de Google pour générer des réponses à l'aide de l'intelligence artificielle.",
+
+        category: "Full-Stack · IA générative",
+
+        features: [
+          {
+            title: "Conversations avec l'IA",
+            description:
+              "Intégration de l'API Gemini de Google pour générer des réponses aux messages des utilisateurs.",
+          },
+          {
+            title: "Interface de chat interactive",
+            description:
+              "Une interface conversationnelle responsive permettant d'afficher clairement les messages de l'utilisateur et les réponses de l'IA.",
+          },
+          {
+            title: "Affichage Markdown",
+            description:
+              "Formatage des réponses de l'IA avec du texte structuré, des blocs de code et des listes pour faciliter la lecture.",
+          },
+          {
+            title: "Intégration d'une API backend",
+            description:
+              "Utilisation de NestJS pour gérer la communication entre le frontend et l'API Gemini de Google.",
+          },
+          {
+            title: "Architecture modulaire",
+            description:
+              "Séparation des responsabilités entre le frontend et le backend pour faciliter la maintenance et l'évolution de l'application.",
+          },
+        ],
+
+        challenges: [
+          {
+            title: "Intégration d'une API LLM",
+            problem:
+              "Connecter une API externe de modèle de langage tout en conservant une architecture applicative claire.",
+            solution:
+              "Intégration de l'API Gemini de Google à travers le backend NestJS, en séparant la communication avec l'API du frontend.",
+          },
+          {
+            title: "Affichage des réponses de l'IA",
+            problem:
+              "Les réponses générées par l'IA peuvent contenir du contenu structuré, des extraits de code et du Markdown.",
+            solution:
+              "Mise en place du rendu Markdown afin de présenter les réponses de manière claire et lisible.",
+          },
+          {
+            title: "Création d'une expérience conversationnelle",
+            problem:
+              "Créer une expérience de chat fluide nécessite une bonne organisation des messages et une mise à jour réactive de l'interface.",
+            solution:
+              "Développement d'une interface React réutilisable pour afficher les messages de l'utilisateur et les réponses de l'IA.",
           },
         ],
 

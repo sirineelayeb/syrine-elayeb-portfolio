@@ -1,206 +1,234 @@
 "use client";
 
+import { useState } from "react";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { getTranslations } from "@/lib/translations";
 
+const EMAIL = "syrine.elayeb21@gmail.com";
+
+const formCopy = {
+  en: {
+    response: "I respond within 24 hours",
+    formTitle: "Send me a message",
+    name: "Your name",
+    email: "Your email",
+    subject: "Subject",
+    message: "Your message",
+    send: "Send message",
+    sending: "Sending...",
+    sent: "Message sent successfully!",
+    error: "Message not sent. Please email me directly.",
+  },
+  fr: {
+    response: "Je réponds sous 24 heures",
+    formTitle: "Envoyez-moi un message",
+    name: "Votre nom",
+    email: "Votre e-mail",
+    subject: "Objet",
+    message: "Votre message",
+    send: "Envoyer le message",
+    sending: "Envoi...",
+    sent: "Message envoyé avec succès !",
+    error: "Échec de l'envoi. Contactez-moi par e-mail.",
+  },
+};
+
+const inputClass =
+  "mt-2 w-full rounded-xl border border-border bg-background px-4 py-3 text-foreground outline-none focus:border-violet focus:ring-0 placeholder:text-muted/60";
 export default function Contact() {
   const { language } = useLanguage();
   const t = getTranslations(language);
+  const f = formCopy[language === "fr" ? "fr" : "en"];
+
+  const [status, setStatus] = useState("");
+
+  const contacts = [
+    { label: t.contact.email, value: EMAIL, href: `mailto:${EMAIL}` },
+    {
+      label: t.contact.whatsapp,
+      value: t.contact.messageMe,
+      href: "https://wa.me/21650778952",
+    },
+    {
+      label: t.contact.github,
+      value: "sirineelayeb",
+      href: "https://github.com/sirineelayeb",
+    },
+    {
+      label: t.contact.linkedin,
+      value: "Syrine Elayeb",
+      href: "https://www.linkedin.com/in/syrine-elayeb-455235243/",
+    },
+  ];
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+    setStatus("sending");
+
+    const data = new FormData(e.currentTarget);
+    data.append("access_key", process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: data,
+      });
+
+      const result = await response.json();
+
+      if (!result.success) throw new Error();
+
+      e.currentTarget.reset();
+      setStatus("sent");
+    } catch {
+      setStatus("error");
+    }
+  }
 
   return (
     <section
       id="contact"
-      className="relative overflow-hidden border-t border-border bg-gradient-to-br from-violet/5 via-background to-cyan/5 py-24 sm:py-32"
+      className="border-t border-border bg-background py-24 sm:py-32"
     >
-      {/* Background decoration */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-32 top-20 -z-10 h-80 w-80 rounded-full bg-gradient-to-br from-violet/10 to-cyan/10 blur-3xl"
-      />
-
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-32 bottom-0 -z-10 h-64 w-64 rounded-full bg-violet/5 blur-3xl"
-      />
-
       <div className="mx-auto max-w-6xl px-6">
-        {/* Section header */}
-        <div className="mx-auto max-w-3xl text-center">
-          <div className="mb-5 inline-flex items-center gap-3">
-            <span className="h-px w-8 bg-gradient-to-r from-violet to-cyan" />
+        <div className="text-center">
+          <p className="mb-6 text-base font-medium text-accent">
+            {t.contact.label}
+          </p>
 
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-              {t.contact.label}
-            </p>
-
-            <span className="h-px w-8 bg-gradient-to-r from-cyan to-violet" />
-          </div>
-
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-            {t.contact.title}{" "}
-            <span className="gradient-text">{t.contact.titleHighlight}</span>
+          <h2 className="text-balance text-5xl font-extrabold">
+            {t.contact.title}
+            <span className="gradient-text block">
+              {t.contact.titleHighlight}
+            </span>
           </h2>
         </div>
 
-        {/* Contact card */}
-        <div className="relative mx-auto mt-14 max-w-5xl overflow-hidden rounded-2xl border border-border bg-surface">
-          {/* Gradient accent */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-violet to-transparent"
-          />
+        <div className="mt-16 grid gap-12 lg:grid-cols-2">
+          <div>
+            <p className="inline-block rounded-full border border-border bg-surface px-4 py-2 text-sm font-semibold">
+              {f.response}
+            </p>
 
-          <div className="grid gap-10 p-8 sm:p-10 lg:grid-cols-[1fr_1fr] lg:gap-14 lg:p-12">
-            {/* Left side */}
-            <div className="flex flex-col justify-center">
-              {/* Availability */}
-              <div className="flex items-center gap-3">
-                <span aria-hidden="true" className="relative flex h-2.5 w-2.5">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan opacity-60" />
-                  <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-cyan" />
-                </span>
+            <p className="mt-4 text-sm text-muted">{t.contact.availability}</p>
 
-                <span className="text-sm font-medium text-muted">
-                  {t.contact.availability}
-                </span>
-              </div>
+            <h3 className="mt-8 text-2xl font-semibold">
+              {t.contact.opportunityTitle}
+            </h3>
 
-              <p className="mt-8 text-sm font-medium uppercase tracking-[0.15em] text-violet">
-                {t.contact.getInTouch}
-              </p>
+            <p className="mt-4 leading-7 text-muted">
+              {t.contact.opportunityDescription}
+            </p>
 
-              <h3 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
-                {t.contact.opportunityTitle}
-              </h3>
+            <p className="mt-4 text-sm leading-6 text-muted">
+              {t.contact.opportunityDescriptionSecond}
+            </p>
 
-              <p className="mt-4 max-w-lg text-sm leading-6 text-muted sm:text-base">
-                {t.contact.opportunityDescription}
-              </p>
-
-              <p className="mt-6 max-w-lg text-sm leading-6 text-muted">
-                {t.contact.opportunityDescriptionSecond}
-              </p>
-            </div>
-
-            {/* Right side */}
-            <div className="flex flex-col justify-center">
-              <p className="text-sm font-medium uppercase tracking-[0.15em] text-muted">
-                {t.contact.contactMe}
-              </p>
-
-              {/* Contact methods */}
-              <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                {/* Email */}
+            <div className="mt-8 space-y-3">
+              {contacts.map((contact) => (
                 <a
-                  href="mailto:syrine.elayeb21@gmail.com"
-                  className="group rounded-xl border border-border bg-background p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-violet/30 hover:bg-gradient-to-r hover:from-violet/5 hover:to-cyan/5"
-                >
-                  <div className="flex items-center justify-between">
-                    <p className="text-xs font-medium uppercase tracking-wider text-muted">
-                      {t.contact.email}
-                    </p>
-
-                    <span
-                      aria-hidden="true"
-                      className="text-muted transition-transform duration-200 group-hover:translate-x-1 group-hover:text-violet"
-                    >
-                      →
-                    </span>
-                  </div>
-
-                  <p className="mt-2 truncate text-sm font-medium text-foreground">
-                    syrine.elayeb21@gmail.com
-                  </p>
-                </a>
-
-                {/* WhatsApp */}
-                <a
-                  href="https://wa.me/50778952"
-                  target="_blank"
+                  key={contact.href}
+                  href={contact.href}
+                  target={
+                    contact.href.startsWith("http") ? "_blank" : undefined
+                  }
                   rel="noopener noreferrer"
-                  className="group rounded-xl border border-border bg-background p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan/30 hover:bg-gradient-to-r hover:from-cyan/5 hover:to-violet/5"
+                  className="flex items-center justify-between gap-4 rounded-full border border-border bg-surface px-6 py-4 transition hover:border-violet hover:shadow-lg"
                 >
-                  <div className="flex items-center justify-between">
-                    <p className="text-xs font-medium uppercase tracking-wider text-muted">
-                      {t.contact.whatsapp}
-                    </p>
+                  <span className="text-sm text-muted">{contact.label}</span>
 
-                    <span
-                      aria-hidden="true"
-                      className="text-muted transition-transform duration-200 group-hover:translate-x-1 group-hover:text-cyan"
-                    >
-                      ↗
-                    </span>
-                  </div>
-
-                  <p className="mt-2 text-sm font-medium text-foreground">
-                    {t.contact.messageMe}
-                  </p>
+                  <span className="break-all font-medium hover:text-violet">
+                    {contact.value} ↗
+                  </span>
                 </a>
-
-                {/* GitHub */}
-                <a
-                  href="https://github.com/sirineelayeb"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group rounded-xl border border-border bg-background p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-violet/30 hover:bg-gradient-to-r hover:from-violet/5 hover:to-cyan/5"
-                >
-                  <div className="flex items-center justify-between">
-                    <p className="text-xs font-medium uppercase tracking-wider text-muted">
-                      {t.contact.github}
-                    </p>
-
-                    <span
-                      aria-hidden="true"
-                      className="text-muted transition-transform duration-200 group-hover:translate-x-1 group-hover:text-violet"
-                    >
-                      ↗
-                    </span>
-                  </div>
-
-                  <p className="mt-2 text-sm font-medium text-foreground">
-                    sirineelayeb
-                  </p>
-                </a>
-
-                {/* LinkedIn */}
-                <a
-                  href="https://www.linkedin.com/in/syrine-elayeb-455235243/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group rounded-xl border border-border bg-background p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-violet/30 hover:bg-gradient-to-r hover:from-violet/5 hover:to-cyan/5"
-                >
-                  <div className="flex items-center justify-between">
-                    <p className="text-xs font-medium uppercase tracking-wider text-muted">
-                      {t.contact.linkedin}
-                    </p>
-
-                    <span
-                      aria-hidden="true"
-                      className="text-muted transition-transform duration-200 group-hover:translate-x-1 group-hover:text-violet"
-                    >
-                      ↗
-                    </span>
-                  </div>
-
-                  <p className="mt-2 text-sm font-medium text-foreground">
-                    Syrine Elayeb
-                  </p>
-                </a>
-              </div>
+              ))}
             </div>
           </div>
+
+          <form
+            onSubmit={handleSubmit}
+            className="rounded-2xl border border-border bg-surface p-6 sm:p-10"
+          >
+            <h3 className="text-2xl font-semibold">{f.formTitle}</h3>
+
+            <div className="mt-6 grid gap-5 sm:grid-cols-2">
+              <label className="text-sm font-medium">
+                {f.name}
+                <input
+                  name="name"
+                  type="text"
+                  placeholder={language === "fr" ? "Votre nom" : "Your name"}
+                  required
+                  className={inputClass}
+                />
+              </label>
+
+              <label className="text-sm font-medium">
+                {f.email}
+                <input
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                  className={inputClass}
+                />
+              </label>
+
+              <label className="text-sm font-medium sm:col-span-2">
+                {f.subject}
+                <input
+                  name="subject"
+                  type="text"
+                  placeholder={
+                    language === "fr" ? "Offre d'emploi" : "Job opportunity"
+                  }
+                  required
+                  className={inputClass}
+                />
+              </label>
+
+              <label className="text-sm font-medium sm:col-span-2">
+                {f.message}
+                <textarea
+                  name="message"
+                  rows={5}
+                  placeholder={
+                    language === "fr"
+                      ? "Parlez-moi de votre projet ou du poste..."
+                      : "Tell me about your project or role..."
+                  }
+                  required
+                  className={`${inputClass} resize-y`}
+                />
+              </label>
+            </div>
+
+            <button
+              type="submit"
+              disabled={status === "sending"}
+              className="mt-6 w-full rounded-xl bg-foreground px-6 py-4 font-semibold text-background transition hover:bg-accent-hover disabled:opacity-60"
+            >
+              {status === "sending" ? f.sending : f.send}
+            </button>
+
+            {status === "sent" && (
+              <p className="mt-3 text-center text-sm text-green-600">
+                {f.sent}
+              </p>
+            )}
+
+            {status === "error" && (
+              <p className="mt-3 text-center text-sm text-red-500">{f.error}</p>
+            )}
+          </form>
         </div>
 
-        {/* Bottom statement */}
-        <div className="mx-auto mt-10 max-w-2xl text-center">
-          <p className="text-sm leading-6 text-muted">
-            {t.contact.bottomStatement}{" "}
-            <span className="font-medium text-foreground">
-              {t.contact.bottomHighlight}
-            </span>
-          </p>
-        </div>
+        <p className="mx-auto mt-12 max-w-2xl text-center text-sm leading-6 text-muted">
+          {t.contact.bottomStatement}{" "}
+          <span className="font-medium text-foreground">
+            {t.contact.bottomHighlight}
+          </span>
+        </p>
       </div>
     </section>
   );

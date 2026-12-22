@@ -20,7 +20,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
   return (
     <article className="group overflow-hidden rounded-2xl border border-border bg-surface transition-all duration-300 hover:-translate-y-1 hover:border-foreground/20 hover:bg-surface-hover">
-      {/* Project visual */}
       <div className="relative aspect-[16/10] overflow-hidden border-b border-border bg-background">
         {project.image ? (
           <div className="absolute inset-0">
@@ -31,7 +30,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           </div>
         ) : (
           <div className="relative flex h-full items-center justify-center overflow-hidden">
-            {/* Decorative background */}
             <div
               aria-hidden="true"
               className="absolute -right-24 -top-24 h-64 w-64 rounded-full bg-accent/10 blur-3xl"
@@ -42,7 +40,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               className="absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-accent/5 blur-3xl"
             />
 
-            {/* Subtle grid */}
             <div
               aria-hidden="true"
               className="absolute inset-0 opacity-[0.03]"
@@ -66,7 +63,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         )}
       </div>
 
-      {/* Project content */}
       <div className="p-6">
         <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">
           {projectTranslation.category}
@@ -80,7 +76,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {projectTranslation.shortDescription}
         </p>
 
-        {/* Technologies */}
         <div className="mt-5 flex flex-wrap gap-2">
           {project.technologies.slice(0, 5).map((technology) => (
             <span
@@ -98,21 +93,30 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           )}
         </div>
 
-        {/* Actions */}
         <div className="mt-6 flex items-center gap-5">
           <Link
             href={`/projects/${project.slug}`}
             className="inline-flex items-center text-sm font-medium transition-colors hover:text-accent"
           >
             {t.projects.actions.viewProject}
-
-            <span
-              aria-hidden="true"
-              className="ml-2 transition-transform duration-200 group-hover:translate-x-1"
-            >
+            <span aria-hidden="true" className="ml-2">
               →
             </span>
           </Link>
+
+          {project.demo && (
+            <a
+              href={project.demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center text-sm font-medium text-muted transition-colors hover:text-accent"
+            >
+              {project.demoLabel || "View Demo"}
+              <span aria-hidden="true" className="ml-1.5">
+                ↗
+              </span>
+            </a>
+          )}
 
           {project.video && (
             <a
@@ -122,7 +126,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               className="inline-flex items-center text-sm font-medium text-muted transition-colors hover:text-accent"
             >
               {t.projects.actions.watchDemo}
-
               <span aria-hidden="true" className="ml-1.5">
                 ↗
               </span>

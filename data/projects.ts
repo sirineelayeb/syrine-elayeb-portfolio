@@ -1,4 +1,9 @@
-export type ProjectKey = "nawat" | "haultrack" | "aiRobotHealth" | "elearning";
+export type ProjectKey =
+  | "nawat"
+  | "haultrack"
+  | "aiRobotHealth"
+  | "elearning"
+  | "miniAI";
 
 export interface Project {
   slug: string;
@@ -26,6 +31,26 @@ export interface Project {
   }[];
 }
 export const projects: Project[] = [
+  {
+    slug: "mini-ai-chatbot",
+    key: "miniAI",
+    category: "Full-Stack · Generative AI",
+    technologies: [
+      "React 19",
+      "Vite",
+      "TypeScript",
+      "NestJS",
+      "Node.js",
+      "Google Gemini API",
+      "Axios",
+      "REST API",
+    ],
+    image: "/images/projects/mini-ai/mini-ai.png",
+    github: "https://github.com/sirineelayeb/MiniAI",
+    demo: "https://mini-ai-flax.vercel.app/",
+    demoLabel: "View App",
+    featured: true,
+  },
   {
     slug: "nawat",
     key: "nawat",
