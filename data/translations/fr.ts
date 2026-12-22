@@ -9,22 +9,22 @@ export const fr: Translation = {
     contact: "Contact",
   },
   hero: {
+    available: "Ouverte aux opportunités",
+
     label: "Développeuse Full-Stack",
 
-    title:
-      "Je crée des applications web modernes qui répondent à de vrais besoins.",
+    title: "Je transforme des besoins concrets en applications web fiables.",
 
     description:
-      "Je suis Syrine Elayeb, développeuse Full-Stack spécialisée dans la création d'applications évolutives avec React, Node.js, NestJS et des technologies backend modernes, avec un fort intérêt pour l'IA et l'IoT.",
+      "Je développe des applications web évolutives avec React, Node.js et NestJS, avec un intérêt particulier pour les projets liés à l’IA et à l’IoT.",
 
     roles: [
       "Développeuse Full-Stack",
       "Ingénieure Full-Stack en IA",
-      "Ingénieure Logiciel IoT",
+      "Ingénieure logiciel IoT",
     ],
 
-    learning:
-      "Toujours apprendre, explorer de nouvelles technologies et transformer les idées en solutions utiles.",
+    learning: "Curieuse de nature, j’apprends en continu en construisant.",
   },
   actions: {
     linkedin: "LinkedIn",

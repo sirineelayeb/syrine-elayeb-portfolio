@@ -19,12 +19,14 @@ export const en: Translation = {
   language: "Language",
 
   hero: {
+    available: "Open to opportunities",
+
     label: "Full-Stack Developer",
 
-    title: "I build modern web applications that solve real problems.",
+    title: "I turn real problems into reliable web applications.",
 
     description:
-      "I'm Syrine Elayeb, a Full-Stack Developer focused on building scalable applications with React, Node.js, NestJS, and modern backend technologies, with a strong interest in AI and IoT.",
+      "I build scalable web applications with React, Node.js and NestJS, and I’m especially drawn to projects involving AI and IoT.",
 
     roles: [
       "Full-Stack Developer",
@@ -32,8 +34,7 @@ export const en: Translation = {
       "IoT Software Engineer",
     ],
 
-    learning:
-      "Always learning, exploring new technologies, and turning ideas into useful solutions.",
+    learning: "Curious by nature, and always learning by building.",
   },
   about: {
     label: "About me",

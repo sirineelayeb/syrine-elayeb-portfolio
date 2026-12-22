@@ -42,6 +42,7 @@ export interface Translation {
   language: string;
 
   hero: {
+    available: string;
     label: string;
     title: string;
     description: string;
